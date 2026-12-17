@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -203,7 +209,9 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +238,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -658,13 +671,42 @@
       {
         "filename": "Resolver.kicad_sch",
         "name": "Resolver",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "523f7779-1528-413b-945f-f6d767da15c0"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R1-36,C1-16,#PWR1-101,D1-44,J1-22,U1-12",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "523f7779-1528-413b-945f-f6d767da15c0",
+      "Resolver"
+    ],
+    [
+      "6e4d8167-7092-4049-8c5e-daf7bbc87269",
+      "RX Input 1 LPF"
+    ],
+    [
+      "492dfd8d-85b2-4adc-88f6-b731265146e4",
+      "RX Input 2 LPF"
+    ],
+    [
+      "1c94b2c3-ef4b-434c-9f4a-3b338f0bcfb4",
+      "RX Input 3 LPF"
+    ],
+    [
+      "fbc527d2-d453-4a34-825f-e139bb1e1369",
+      "RX Input 4 LPF"
+    ],
+    [
+      "d3edb640-ecc1-4dd5-b703-f4f02c393852",
+      "RX Input 5 LPF"
+    ],
+    [
+      "e91b4a16-6d52-48c4-ad39-ca5f7dccb9c5",
+      "RX Input 6 LPF"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
